@@ -23,6 +23,8 @@ Miscellanies
   - National Tennis Rating Program 4.0+
   - Team winner, Texas Tennis on Campus Series at Texas A&M, Fall 2021.
 	![image info](../images/tennis.jpeg){: width="45%" style="display: block; margin: 0 auto;"}
+* Ski
+  - I do ski at Lake Tahoe Area. 
 * Running 
   - Seoul International Marathon, 2017
   - Texas Independence Relay, 200 miles, April, 2022 (Ranking: No.18 / Mixed).
